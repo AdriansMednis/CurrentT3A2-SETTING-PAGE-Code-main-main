@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Work / Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <!-- Logo Area -->
+    <header class="brand-area">
+        <img src="bsdclogo.png" alt="BSDC Logo" class="logo">
+    </header>
+
+    <!-- Top Bar -->
+    <header class="topbar">
+
+        <div class="page-breadcrumb">
+            College Work / Dashboard
+        </div>
+
+        <div class="topbar-right">
+
+            <input
+                type="text"
+                id="taskSearch"
+                class="search-box"
+                placeholder="Search Tasks....."
+            >
+
+            <a href="notifications.html" class="bell-wrapper">
+
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="#000">
+                    <path d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22zm7-6V11a7 7 0 0 0-5.5-6.83V3a1.5 1.5 0 0 0-3 0v1.17A7 7 0 0 0 5 11v5L3 18v1h18v-1l-2-2z"/>
+                </svg>
+
+                <span class="bell-badge"></span>
+
+            </a>
+
+            <a href="settings.html" class="avatar">
+                CP
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div>
+
+            <div class="sidebar-section-label">
+                COLLEGE WORK
+            </div>
+
+            <ul class="nav-list">
+
+                <li>
+                    <a href="dashboard.html" class="nav-link active">
+                        Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="to-do-list.html" class="nav-link">
+                        To-Do-List
+                    </a>
+                </li>
+
+                <li>
+                    <a href="calendar.html" class="nav-link">
+                        Calendar
+                    </a>
+                </li>
+
+                <li>
+                    <a href="notifications.html" class="nav-link">
+                        Notifications
+                    </a>
+                </li>
+
+                <li>
+                    <a href="settings.html" class="nav-link">
+                        Settings
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+        <div class="sidebar-footer">
+
+            <div class="footer-avatar">
+                CP
+            </div>
+
+            <div class="footer-meta">
+                <div class="footer-name">
+                    Cole Palmer
+                </div>
+
+                <div>
+                    30272561@bsdc.ac.uk
+                </div>
+            </div>
+
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <div class="hero-kicker">
+            YOUR STUDY SPACE
+        </div>
+
+        <h1 class="hero-title">
+            Hey, Cole 🔥
+        </h1>
+
+        <p class="hero-subtitle">
+            Here's what's happening with your tasks today.
+        </p>
+
+        <!-- Buttons -->
+        <div class="dashboard-buttons">
+
+            <a href="calendar.html" class="action-btn">
+                View Calendar
+            </a>
+
+            <button id="addTaskBtn" class="action-btn">
+                + New Task
+            </button>
+            <button id="undoDeleteBtn" class="action-btn">
+    Undo Delete
+</button>
+
+
+        </div>
+
+        <!-- Stats -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <h3>Total Tasks</h3>
+                <span id="totalTasks">0</span>
+                <small>Across all your lists</small>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <span id="completedTasks">0</span>
+                <small>Completed tasks</small>
+            </div>
+
+            <div class="stat-card">
+                <h3>Due Today</h3>
+                <span id="dueToday">0</span>
+                <small>Due today</small>
+            </div>
+
+            <div class="stat-card">
+                <h3>Remaining Tasks</h3>
+                <span id="remainingTasks">0</span>
+                <small>You have got this</small>
+            </div>
+
+        </section>
+
+        <!-- Tasks Section -->
+        <section class="tasks-section">
+
+            <div class="tasks-header">
+
+                <h2>
+                    Up Coming Tasks
+                </h2>
+
+            </div>
+
+            <div id="taskList">
+
+                <!-- Tasks appear here -->
+
+            </div>
+
+        </section>
+
+        <!-- Progress -->
+        <section class="progress-section">
+
+            <div class="progress-card">
+
+                <h2>
+                    Progress
+                </h2>
+
+                <div id="progressCircle">
+                    <span id="progressPercent">
+                        0%
+                    </span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Coming Up -->
+        <section class="coming-up">
+
+            <div class="coming-header">
+
+                <h2>
+                    Coming Up
+                </h2>
+
+                <a href="calendar.html">
+                    Open Calendar >
+                </a>
+
+            </div>
+
+            <div class="calendar-preview">
+
+                <div class="day-box">
+
+                    <h3>Monday</h3>
+
+                    <span class="day-number">
+                        22
+                    </span>
+
+                    <p>Biology Homework</p>
+
+                </div>
+
+                <div class="day-box">
+
+                    <h3>Tuesday</h3>
+
+                    <span class="day-number">
+                        23
+                    </span>
+
+                    <p>Nothing Due</p>
+
+                </div>
+
+                <div class="day-box">
+
+                    <h3>Wednesday</h3>
+
+                    <span class="day-number">
+                        24
+                    </span>
+
+                    <p>Nothing Due</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="dashboard.js"></script>
+
+</body>
+</html>
